@@ -7,6 +7,6 @@
 
 **Rich, fast & open-source documentation platform.**
 
-Write Markdown, ship docs that look the part.
+The only documentation platform you'll ever need.
 
 </div>
