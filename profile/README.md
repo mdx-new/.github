@@ -5,8 +5,5 @@
   <img src="https://raw.githubusercontent.com/mdx-new/.github/main/profile/brand/wordmark.svg" alt="MDX.new" height="48">
 </picture>
 
-**Rich, fast & open-source documentation platform.**
-
-The only documentation platform you'll ever need.
-
+**Say Hello (👋) to the only documentation platform you'll ever need.**
 </div>
