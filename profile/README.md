@@ -7,4 +7,6 @@
 
 **Rich, fast & open-source documentation platform.**
 
+Write Markdown, ship docs that look the part.
+
 </div>
