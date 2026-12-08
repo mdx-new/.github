@@ -7,6 +7,4 @@
 
 **Rich, fast & open-source documentation platform.**
 
-Write Markdown, get a beautiful docs site with search, private pages, an AI assistant that cites your docs, and MCP for coding agents. Self-host it, or use the hosted one.
-
 </div>
